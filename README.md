@@ -102,27 +102,27 @@ music-school-landing/
 # 1. Repositoryni klonlash
 git clone https://github.com/Iqbolshoh/music-school-landing.git
 ```
-# 2. Papkaga o'tish
+## 2. Papkaga o'tish
 cd music-school-landing
 
-# 3. index.html ni brauzerda ochish
+## 3. index.html ni brauzerda ochish
 open index.html
-# yoki
+ yoki
 start index.html  # Windows
 
-# 1. GitHub repository yaratish
+##  1. GitHub repository yaratish
 git init
 git add .
 git commit -m "Initial commit: Music School Landing Page"
 
-# 2. Remote qo'shish
+## 2. Remote qo'shish
 git remote add origin https://github.com/Iqbolshoh/music-school-landing.git
 
-# 3. Push qilish
+## 3. Push qilish
 git push -u origin main
 
-# 4. GitHub Pages'ni yoqish
-# Settings → Pages → Branch: main → Save
+## 4. GitHub Pages'ni yoqish
+Settings → Pages → Branch: main → Save
 
 ## Yangi kurs qo'shish
 script.js dagi courses massiviga qo'shing:

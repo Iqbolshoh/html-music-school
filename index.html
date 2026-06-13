@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melody Music School | Musiqa sari birinchi qadam</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Header / Navbar -->
+<nav class="navbar">
+    <div class="container">
+        <div class="nav-wrapper">
+            <div class="logo">
+                <i class="fas fa-music"></i>
+                <span>Melody<span class="accent">School</span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+                <li><a href="#about" class="nav-link">Biz haqimizda</a></li>
+                <li><a href="#courses" class="nav-link">Kurslar</a></li>
+                <li><a href="#teachers" class="nav-link">Ustozlar</a></li>
+                <li><a href="#contact" class="nav-link">Aloqa</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="container">
+        <div class="hero-wrapper">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-head-side-vr"></i> 10+ yillik tajriba
+                </div>
+                <h1>Musiqa sari <span class="gradient-text">birinchi qadam</span></h1>
+                <p>Professional musiqa ta'limi. Yoshingizdan qat'iy nazar, biz sizga musiqaning sehrli olamiga kirishga yordam beramiz.</p>
+                <div class="hero-buttons">
+                    <a href="#courses" class="btn btn-primary">
+                        <i class="fas fa-graduation-cap"></i> Kurslarni ko'rish
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-phone-alt"></i> Bepul konsultatsiya
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">O'quvchi</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Ustoz</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="8">0</div>
+                        <div class="stat-label">Yo'nalish</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="120">0</div>
+                        <div class="stat-label">Muvaffaqiyatli</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card card-1">
+                    <i class="fas fa-guitar"></i>
+                    <span>Gitara</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-piano"></i>
+                    <span>Pianino</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-drum"></i>
+                    <span>Baraban</span>
+                </div>
+                <div class="hero-circle"></div>
+                <div class="hero-circle-2"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Biz haqimizda</span>
+            <h2>Nima uchun <span class="gradient-text">Melody School?</span></h2>
+            <p>Biz faqat musiqa o'rgatmaymiz, biz san'atni sevishni o'rgatamiz</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="about-icon"><i class="fas fa-chalkboard-user"></i></div>
+                <h3>Professional ustozlar</h3>
+                <p>Konservatoriya va san'at universitetlarini tamomlagan tajribali pedagoglar</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon"><i class="fas fa-clock"></i></div>
+                <h3>Moslashuvchan jadval</h3>
+                <p>Sizga qulay vaqtda darslarga qatnashish imkoniyati</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon"><i class="fas fa-users"></i></div>
+                <h3>Individual va guruh</h3>
+                <p>Shaxsiy yondashuv yoki jamoa bilan o'rganish sizning tanlovingiz</p>
+            </div>
+            <div class="about-card">
+                <div class="about-icon"><i class="fas fa-medal"></i></div>
+                <h3>Sertifikat</h3>
+                <p>Kursni tugatgach, davlat tomonidan tan olingan sertifikat</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Courses Section -->
+<section id="courses" class="courses">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Kurslarimiz</span>
+            <h2>Bizning <span class="gradient-text">yo'nalishlar</span></h2>
+            <p>Har bir yo'nalish bo'yicha tajribali ustozlar va zamonaviy uslub</p>
+        </div>
+        <div class="courses-grid" id="coursesGrid">
+            <!-- Courses will be injected via JS -->
+        </div>
+    </div>
+</section>
+
+<!-- Teachers Section -->
+<section id="teachers" class="teachers">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-tag">Ustozlar</span>
+            <h2>Tajribali <span class="gradient-text">pedagoglar</span></h2>
+            <p>Har bir ustoz o'z sohasining mutaxassisi</p>
+        </div>
+        <div class="teachers-grid" id="teachersGrid">
+            <!-- Teachers will be injected via JS -->
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+    <div class="container">
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="section-tag">Aloqa</div>
+                <h2>Biz bilan <span class="gradient-text">bog'laning</span></h2>
+                <p>Har qanday savol yoki taklifingiz bo'lsa, biz bilan bog'lanishingiz mumkin</p>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Manzil</h4>
+                        <p>Samarqand sh., Registon ko'chasi 15</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Telefon</h4>
+                        <p>+998 90 123 45 67</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@melodyschool.uz</p>
+                    </div>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Ismingiz" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Telefon raqam">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Xabaringiz..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">
+                        <i class="fas fa-paper-plane"></i> Yuborish
+                    </button>
+                    <div id="formMessage" class="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fas fa-music"></i>
+                <span>Melody<span class="accent">School</span></span>
+                <p>Musiqani sevganlar uchun eng yaxshi joy</p>
+            </div>
+            <div class="footer-links">
+                <h4>Menyu</h4>
+                <ul>
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#courses">Kurslar</a></li>
+                    <li><a href="#teachers">Ustozlar</a></li>
+                </ul>
+            </div>
+            <div class="footer-hours">
+                <h4>Ish vaqti</h4>
+                <p><i class="far fa-calendar-alt"></i> Dushanba - Shanba</p>
+                <p><i class="far fa-clock"></i> 09:00 - 20:00</p>
+                <p><i class="fas fa-sun"></i> Yakshanba: Dam olish</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Melody Music School. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

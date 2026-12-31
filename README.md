@@ -100,10 +100,10 @@ music-school-landing/
 
 ```bash
 # 1. Repositoryni klonlash
-git clone https://github.com/Iqbolshoh/music-school-landing.git
+git clone https://github.com/Iqbolshoh/html-music-school.git
 ```
 ## 2. Papkaga o'tish
-cd music-school-landing
+cd html-music-school
 
 ## 3. index.html ni brauzerda ochish
 open index.html
@@ -116,7 +116,7 @@ git add .
 git commit -m "Initial commit: Music School Landing Page"
 
 ## 2. Remote qo'shish
-git remote add origin https://github.com/Iqbolshoh/music-school-landing.git
+git remote add origin https://github.com/Iqbolshoh/html-music-school.git
 
 ## 3. Push qilish
 git push -u origin main

@@ -10,7 +10,7 @@
 
 ## ✨ Live Demo
 
-🔗 [View Live Demo](https://your-username.github.io/music-school-landing/)
+🔗 [Source code](https://github.com/Iqbolshoh/html-music-school)
 
 ## 🎯 Loyiha haqida
 
@@ -76,7 +76,7 @@
 
 ## 📂 Fayl Tuzilmasi
 ```bash
-music-school-landing/
+html-music-school/
 ├── index.html # Asosiy landing page
 ├── style.css # Stil fayli
 ├── script.js # JavaScript logika

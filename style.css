@@ -701,7 +701,7 @@ body {
     border-top: 1px solid rgba(250, 204, 21, 0.1);
     color: #5b6e8c;
 }
-/* ========== COURSES (Kengaytirilgan) ========== */
+/* ========== COURSES: CARD DETAILS ========== */
 .courses {
     padding: 80px 0;
 }
@@ -840,7 +840,7 @@ body {
     background: rgba(250, 204, 21, 0.25);
 }
 
-/* ========== TEACHERS (Kengaytirilgan) ========== */
+/* ========== TEACHERS: CARD DETAILS ========== */
 .teachers {
     padding: 80px 0;
     background: linear-gradient(180deg, #0f0f2a, #0a0a1a);

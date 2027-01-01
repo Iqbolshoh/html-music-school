@@ -9,7 +9,7 @@ A single-page landing site for a fictional music school in Samarqand, built with
 - 🧭 **Sticky navbar** that tightens on scroll, highlights the section in view, and collapses into a hamburger menu below 768 px
 - 🎼 **Hero** with animated counters (500 students, 15 teachers, 12 directions, 120 successful graduates) and floating instrument cards
 - 🏫 **About** section with four reasons to choose the school
-- 📚 **12 courses** rendered from a data array: photo, category, description, duration, lessons, students, price (so'm) and level
+- 📚 **12 courses** rendered from a data array: photo, category, description, duration, lessons, students, price (söm) and level
 - 👨‍🏫 **6 teachers** rendered from a data array: photo, specialty, experience, student count and achievement badges
 - 📞 **Contact form** with client-side validation (name, email, optional phone, message), success and error states, and no page reload
 - 🔗 Every course card's contact button scrolls to the form and pre-fills the message with the course name

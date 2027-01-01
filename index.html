@@ -40,7 +40,7 @@
         <div class="hero-wrapper">
             <div class="hero-content">
                 <div class="hero-badge">
-                    <i class="fas fa-head-side-vr"></i> 10+ yillik tajriba
+                    <i class="fas fa-award"></i> 10+ yillik tajriba
                 </div>
                 <h1>Musiqa sari <span class="gradient-text">birinchi qadam</span></h1>
                 <p>Professional musiqa ta'limi. Yoshingizdan qat'iy nazar, biz sizga musiqaning sehrli olamiga kirishga yordam beramiz.</p>
@@ -62,7 +62,7 @@
                         <div class="stat-label">Ustoz</div>
                     </div>
                     <div class="stat">
-                        <div class="stat-number" data-target="8">0</div>
+                        <div class="stat-number" data-target="12">0</div>
                         <div class="stat-label">Yo'nalish</div>
                     </div>
                     <div class="stat">
@@ -77,7 +77,7 @@
                     <span>Gitara</span>
                 </div>
                 <div class="floating-card card-2">
-                    <i class="fas fa-piano"></i>
+                    <i class="fas fa-music"></i>
                     <span>Pianino</span>
                 </div>
                 <div class="floating-card card-3">
@@ -191,21 +191,21 @@
             <div class="contact-form">
                 <form id="contactForm">
                     <div class="form-group">
-                        <input type="text" id="name" placeholder="Ismingiz" required>
+                        <input type="text" id="name" name="name" placeholder="Ismingiz" required>
                     </div>
                     <div class="form-group">
-                        <input type="email" id="email" placeholder="Email" required>
+                        <input type="email" id="email" name="email" placeholder="Email" required>
                     </div>
                     <div class="form-group">
-                        <input type="tel" id="phone" placeholder="Telefon raqam">
+                        <input type="tel" id="phone" name="phone" placeholder="Telefon raqam">
                     </div>
                     <div class="form-group">
-                        <textarea id="message" rows="5" placeholder="Xabaringiz..."></textarea>
+                        <textarea id="message" name="message" rows="5" placeholder="Xabaringiz..."></textarea>
                     </div>
                     <button type="submit" class="btn btn-primary w-100">
                         <i class="fas fa-paper-plane"></i> Yuborish
                     </button>
-                    <div id="formMessage" class="form-message"></div>
+                    <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
                 </form>
             </div>
         </div>

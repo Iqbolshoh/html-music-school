@@ -860,6 +860,7 @@ body {
     border: 1px solid rgba(250, 204, 21, 0.15);
     transition: all 0.3s ease;
     text-align: center;
+    padding: 0;
 }
 
 .teacher-card:hover {
@@ -934,18 +935,18 @@ body {
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.stat-item {
+.teacher-stats .stat-item {
     text-align: center;
 }
 
-.stat-value {
+.teacher-stats .stat-value {
     display: block;
     font-weight: 700;
     color: #facc15;
     font-size: 1rem;
 }
 
-.stat-label {
+.teacher-stats .stat-label {
     font-size: 0.7rem;
     color: #94a3b8;
 }
